@@ -26,7 +26,7 @@
 	"dependencies": {
 		"@companion-module/base": "~1.14.1",
 		"@visibox/api-client": "^1.1.0",
-		"ws": "~8.21.1"
+		"ws": "~8.23.0"
 	},
 	"devDependencies": {
 		"@companion-module/tools": "^2.6.1",
